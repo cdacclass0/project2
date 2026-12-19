@@ -23,7 +23,7 @@ pipeline {
                 }
                 stage("Push image to Docker hub") {
                         steps {
-                                sh "docker push cdacclass7/project2:${BUILD_NUBMER}"
+                                sh "docker push cdacclass7/project2:${BUILD_NUMBER}"
                         }
                 }
                 stage("Update image to minikube") {
